@@ -1,0 +1,165 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+.div1{
+    background:linear-gradient(to right, white 30%, black 30%);
+    padding-bottom: 80px;
+    padding-left: 20px;
+    padding-right:20px;
+    animation-name: contact;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    position: relative;
+    
+}
+
+.div1 h1{
+    font-size: 100px;
+    padding-top:50px;
+    padding-left: 60px;
+    padding-bottom: 50px;
+    letter-spacing: 10px;
+    mix-blend-mode: difference;
+    color: white;
+}
+.condiv h2{
+    mix-blend-mode: difference;
+    color: white;
+    font-size: 35px;
+    padding-bottom: 20px;
+}
+.indiv{
+    display: flex;
+    gap:70px;
+    justify-content: center;
+    align-items: center;
+}
+.condiv{
+    width:700px;
+    position: relative;
+}
+.in{
+    border:2px solid white;
+    background-color: transparent;
+    color:white;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    width:100%;
+    mix-blend-mode: difference;
+    color: white;
+}
+.in1{
+    padding:25px;
+}
+.in2{
+    padding:25px;
+}
+.in3{
+    padding:25px 25px 150px 25px;
+}
+button{
+    width:100%;
+    border:none;
+    background-color: white;
+    padding:25px;
+    border-radius: 10px;
+    font-size: 25px;
+}
+.icon{
+    position: absolute;
+    right:20px;
+    bottom: 0px;
+    height:100px;
+    width:100px;
+    border-radius: 50%;
+    background-color: white;
+    padding-top:25px;
+    font-size: 40px;
+
+}
+input::placeholder{
+    color:white;
+    font-size: 25px;
+}
+.imgdiv{
+    position: relative;
+    width:450px;
+    height:630px;
+}
+.img{
+    width:100%;
+    height:100%;
+}
+.trans{
+    background-color: rgba(216, 216, 216, 0.6);
+    border:1px solid black;
+    border-radius: 10px;
+    position: absolute;
+    left: 30px;
+    bottom:40px;
+    padding:15px;
+    /* width:382px;
+    height:86px; */
+}
+.trans h2{
+    /* font-size: 20px; */
+    letter-spacing: 3px;
+}
+a{
+    color:black;
+}
+@keyframes contact {
+    0%{
+        right:1200px;
+
+    }
+    100%{
+        right:0px;
+    }
+}
+@media only screen and (min-width:600px) and (max-width:900px){
+    .indiv{
+        flex-wrap: wrap;
+    }
+    .in{
+        width:100%;
+    }
+    .condiv{
+        width:100%;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:600px){
+    .indiv{
+        flex-wrap: wrap;
+    }
+    .in{
+        width:100%;
+    }
+    .condiv{
+        width:100%;
+    }
+    .div1 h1{
+        font-size: 70px;
+    }
+    
+    .imgdiv{
+        width:100%;
+    }
+    .trans h2{
+        font-size: 20px;
+        letter-spacing: 0px;
+    }
+    
+}
+@media only screen and (max-width:490px){
+    .div1 h1{
+        font-size: 30px;
+    }
+}
+@media only screen and (min-width:600px) and (max-width:640px){
+    .div1 h1{
+        font-size: 60px;
+    }
+}

@@ -1,0 +1,336 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing: border-box;
+}
+.bigdiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+.white1{
+    width:60%;
+    min-height:100vh;
+    background-color:white;
+    position: relative;
+    animation-name: white1;
+    animation-duration: 2s;
+    animation-delay: 3s;
+    animation-fill-mode: forwards;
+}
+.black1{
+    width:40%;
+    height:100vh;
+    color:white;
+    background-color: black;
+    position: relative;
+    animation-name: black1;
+    animation-duration: 2s;
+    animation-delay: 3s;
+    animation-fill-mode: forwards;
+}
+.white1 h1{
+    font-size: 150px;
+    position: absolute;
+    top:400px;
+    right:0px;
+}
+.black1 h1{
+    font-size: 150px;
+    position: absolute;
+    top:400px;
+    left:0px;
+}
+.dot1{
+    animation-name: dot1;
+    animation-duration: 1s;
+    position: relative;
+}
+.dot2{
+    animation-name: dot1;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    position: relative;
+}
+.dot3{
+    animation-name: dot1;
+    animation-duration: 1s;
+    animation-delay:2s;
+    position: relative;
+}
+a{
+    text-decoration: none;
+    color:white;
+}
+@keyframes white1 {
+    0%{
+        left:0px;
+    }
+    100%{
+        left:-900px;
+        display: none;
+    }
+}
+@keyframes black1 {
+    0%{
+        right:0px;
+    }
+    100%{
+        right:-900px;
+        display: none;
+    }
+}
+@keyframes dot1 {
+    0%{
+        opacity: 0.1;
+    }
+    100%{
+        opacity:0.8;
+    }
+}
+@keyframes dot2 {
+    0%{
+        opacity: 0.1;
+    }
+    100%{
+        opacity:0.8;
+    }
+}
+@keyframes dot3 {
+    0%{
+        opacity: 0.1;
+    }
+    100%{
+        opacity:0.8;
+    }
+}
+@media only screen and (min-width:300px) and (max-width:600px){
+    .bigdiv{
+        flex-wrap: wrap;
+    }
+}
+@media only screen and (min-width:600px) and (max-width:900px){
+    .bigdiv{
+        flex-wrap: wrap;
+    }
+}
+.welcome-box{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    position: absolute;
+    transform: scale(0);
+    animation-duration: 5s;
+    animation-delay: 6s;
+    animation-name: welcome-box;
+    animation-fill-mode: forwards;
+    overflow: hidden;
+}
+.w-white-box{
+    width: 60%;
+    height: 100%;
+    background-color: white;
+}
+.w-black-box{
+
+    width: 40%;
+    height: 100%;
+    background-color: black;
+    color: white;
+}
+.arthi{
+    width: 250px;
+    height: 300px;
+    position: absolute;
+    bottom: 0;
+    left: 20px;
+    z-index: 3;
+}
+.welcome-box h2{
+
+    font-size: 100px;
+}
+.w-white-box{
+    position: relative;
+}
+.w-black-box{
+    position: relative;
+}
+.port{
+    position: absolute;
+    right:5px;
+    bottom: 100px;
+    display: flex;
+    animation-name:port;
+    animation-duration: 1s;
+    animation-delay: 10s;
+    animation-fill-mode: forwards;
+}
+
+.folio{
+    position: absolute;
+    bottom: 100px;
+    left: 5px;
+    display: flex;
+    animation-name: folio;
+    animation-duration: 1s;
+    animation-delay: 10s;
+    animation-fill-mode: forwards;
+}
+.welcome{
+    position:absolute;
+    right: -500px;
+    bottom: 200px;
+      animation-name: welcome;
+      animation-duration: 2s;
+      animation-delay: 6s;
+      animation-fill-mode: forwards;
+}
+.to-my{
+    position: absolute;
+    left: 5px;
+    bottom: -230px;
+  animation-duration: 2s;  
+    animation-name: to-my;
+  animation-delay: 6s;
+  animation-fill-mode: forwards;
+}
+h3{
+    font-size: 50px;
+}
+@keyframes port {
+    to{
+       bottom: 1600px; 
+    }
+}
+@keyframes folio {
+    to{
+        bottom:1600px;
+    }
+}
+@keyframes welcome-box {
+    0%{
+transform: scale(0.1);
+opacity: 1;
+    }
+    20%{
+transform: scale(1);
+opacity: 1;
+    }
+    40%{
+transform: scale(1);
+opacity: 1;
+    }
+    60%{
+transform: scale(1);
+opacity: 1;
+    }
+    80%{
+transform: scale(1);
+opacity: 1;
+    }
+    100%{
+        transform: scale(1);
+opacity: 0;
+display: none;
+    }
+}
+
+@keyframes welcome {
+    to{
+        right: 5px;
+    bottom: 200px;
+    }
+}
+
+@keyframes to-my {
+to{
+    left: 5px;
+    bottom: 200px;
+}
+}
+
+@media only screen and (min-width:300px) and (max-width:600px){
+    .port2{
+        flex-wrap:wrap;
+    }
+}
+@media only screen and (min-width:600px) and (max-width:900px){
+    .port2{
+        flex-wrap:wrap;
+    }
+}
+.nav1{
+    display: flex;
+    gap:200px;  
+    width:100%; 
+}
+.sec p{
+    mix-blend-mode: difference;
+    font-size: 30px;
+    color:white;
+}
+.botnav{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:150px;
+}
+.img2{
+    height:450px;
+    width:450px;
+}
+.sec{
+    display: flex;
+    gap:30px;
+}
+.port3{
+    width:100%;
+    height:100vh;
+    background:linear-gradient(to right, white 60%, black 40%);
+    padding:50px;
+}
+.con p{
+    mix-blend-mode: difference;
+    color:white;
+    font-size: 25px;
+}
+.con h2{
+    mix-blend-mode: difference;
+    color:white;
+    width: 60%;
+    font-size: 45px;
+}
+.btn1{
+    border:none;
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    padding-top:15px;
+    padding-bottom: 15px;
+    padding-right:25px;
+    padding-left: 25px;
+    text-align: center;
+    margin-left:80px;
+}
+.btn2{
+    border:none;
+    background-color:white;
+    border-radius: 25px;
+    padding-top:15px;
+    padding-bottom: 15px;
+    padding-right:25px;
+    padding-left: 25px;
+    text-align: center;
+    margin-left:30px;
+}
+
+.port1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    position: absolute;
+}
